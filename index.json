@@ -3,12 +3,17 @@
     "name": "MITRE ATT&CK",
     "description": "MITRE ATT&CK is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community.",
     "created": "2018-01-17T12:56:55.080Z",
-    "modified": "2026-11-05T15:11:27.678Z",
+    "modified": "2026-12-23T17:22:15.722Z",
     "collections": [
         {
             "id": "x-mitre-collection--1f5f1533-f617-4ca8-9ab4-6a02367fa019",
             "created": "2018-01-17T12:56:55.080Z",
             "versions": [
+                {
+                    "version": "20.2",
+                    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.2.json",
+                    "modified": "2026-12-23T17:20:18.575Z"
+                },
                 {
                     "version": "20.1",
                     "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json",
@@ -233,6 +238,11 @@
             "created": "2020-10-27T14:49:39.188Z",
             "versions": [
                 {
+                    "version": "20.2",
+                    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.2.json",
+                    "modified": "2026-12-23T17:21:46.466Z"
+                },
+                {
                     "version": "20.1",
                     "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.1.json",
                     "modified": "2026-11-05T05:00:37.128Z"
@@ -385,6 +395,11 @@
             "id": "x-mitre-collection--dac0d2d7-8653-445c-9bff-82f934c1e858",
             "created": "2018-01-17T12:56:55.080Z",
             "versions": [
+                {
+                    "version": "20.2",
+                    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.2.json",
+                    "modified": "2026-12-23T17:22:15.722Z"
+                },
                 {
                     "version": "20.1",
                     "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.1.json",

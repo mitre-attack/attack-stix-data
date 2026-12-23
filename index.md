@@ -11,6 +11,7 @@ ATT&CK for Enterprise provides a knowledge base of real-world adversary behavior
 
 | version | released |
 | --- | --- |
+| [Enterprise ATT&CK v20.2](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.2.json) | 23 December 2026 |
 | [Enterprise ATT&CK v20.1](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json) | 05 November 2026 |
 | [Enterprise ATT&CK v20.0](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.0.json) | 13 October 2026 |
 | [Enterprise ATT&CK v19.2](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-19.2.json) | 05 August 2026 |
@@ -61,6 +62,7 @@ The ATT&CK for Industrial Control Systems (ICS) knowledge base categorizes the u
 
 | version | released |
 | --- | --- |
+| [ICS ATT&CK v20.2](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.2.json) | 23 December 2026 |
 | [ICS ATT&CK v20.1](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.1.json) | 05 November 2026 |
 | [ICS ATT&CK v20.0](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.0.json) | 13 October 2026 |
 | [ICS ATT&CK v19.2](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-19.2.json) | 05 August 2026 |
@@ -97,6 +99,7 @@ ATT&CK for Mobile is a matrix of adversary behavior against mobile devices (smar
 
 | version | released |
 | --- | --- |
+| [Mobile ATT&CK v20.2](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.2.json) | 23 December 2026 |
 | [Mobile ATT&CK v20.1](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.1.json) | 05 November 2026 |
 | [Mobile ATT&CK v20.0](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.0.json) | 13 October 2026 |
 | [Mobile ATT&CK v19.2](https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-19.2.json) | 05 August 2026 |

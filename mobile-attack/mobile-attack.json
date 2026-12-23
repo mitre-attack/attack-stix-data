@@ -1,17 +1,17 @@
 {
     "type": "bundle",
-    "id": "bundle--5c356518-53ac-4943-bb48-eb34f30557d5",
+    "id": "bundle--922ef0f3-f49f-4bcb-8198-33e0ac35150c",
     "objects": [
         {
             "type": "x-mitre-collection",
             "id": "x-mitre-collection--dac0d2d7-8653-445c-9bff-82f934c1e858",
             "x_mitre_attack_spec_version": "3.3.0",
             "name": "Mobile ATT&CK",
-            "x_mitre_version": "20.1",
+            "x_mitre_version": "20.2",
             "description": "ATT&CK for Mobile is a matrix of adversary behavior against mobile devices (smartphones and tablets running the Android or iOS/iPadOS operating systems). ATT&CK for Mobile builds upon NIST's Mobile Threat Catalogue and also contains a separate matrix of network-based effects, which are techniques that an adversary can employ without access to the mobile device itself.",
             "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
             "created": "2018-01-17T12:56:55.080Z",
-            "modified": "2026-11-05T05:02:21.441Z",
+            "modified": "2026-12-23T17:22:15.722Z",
             "x_mitre_contents": [
                 {
                     "object_ref": "attack-pattern--00290ac5-551e-44aa-bbd8-c4b913488a6d",
